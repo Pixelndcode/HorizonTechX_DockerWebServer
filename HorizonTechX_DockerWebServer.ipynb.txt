@@ -1,0 +1,231 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": []
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "code",
+      "execution_count": 3,
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "V-59xAmWeydY",
+        "outputId": "cc01d683-e6a3-41ef-f987-41c2abb794bb"
+      },
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "index.html created successfully\n"
+          ]
+        }
+      ],
+      "source": [
+        "html = \"\"\"\n",
+        "<!DOCTYPE html>\n",
+        "<html>\n",
+        "<head>\n",
+        "    <title>Docker Web Server</title>\n",
+        "    </head>\n",
+        "    <body>\n",
+        "        <h1>Welcome to Docker Web Server</h1>\n",
+        "            <p>Created by Deepali Dabaria</p>\n",
+        "            </body>\n",
+        "            </html>\n",
+        "            \"\"\"\n",
+        "\n",
+        "with open(\"index.html\", \"w\") as f:\n",
+        "                f.write(html)\n",
+        "\n",
+        "                print(\"index.html created successfully\")"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "dockerfile = \"\"\"\n",
+        "FROM nginx:latest\n",
+        "\n",
+        "COPY index.html /usr/share/nginx/html/index.html\n",
+        "\"\"\"\n",
+        "\n",
+        "with open(\"Dockerfile\", \"w\") as f:\n",
+        "    f.write(dockerfile)\n",
+        "\n",
+        "    print(\"Dockerfile created successfully\")"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "nxFU4Jk4e--m",
+        "outputId": "83e53b18-5cf2-4201-db6b-db80f852de29"
+      },
+      "execution_count": 4,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Dockerfile created successfully\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "readme = \"\"\"\n",
+        "# Docker Web Server\n",
+        "\n",
+        "This project demonstrates deployment of a simple web server using Docker and Nginx.\n",
+        "\n",
+        "## Features\n",
+        "- Docker Containerization\n",
+        "- Nginx Web Server\n",
+        "- Static Website Hosting\n",
+        "\"\"\"\n",
+        "\n",
+        "with open(\"README.md\", \"w\") as f:\n",
+        "    f.write(readme)\n",
+        "\n",
+        "    print(\"README created successfully\")"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "suFmcpr-fBY6",
+        "outputId": "86edb6ab-3ed8-46ad-9136-56e1cae18e30"
+      },
+      "execution_count": 5,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "README created successfully\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "!ls"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "qqF_d5EZfDOT",
+        "outputId": "0a93ff7d-49a5-403d-e5d0-fa9e382f0d69"
+      },
+      "execution_count": 7,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Dockerfile  index.html\tREADME.md  sample_data\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "!cat index.html"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "8EmJ7S9YfFYP",
+        "outputId": "776725a7-2193-410f-8015-070ee3c68bf6"
+      },
+      "execution_count": 8,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "\n",
+            "<!DOCTYPE html>\n",
+            "<html>\n",
+            "<head>\n",
+            "    <title>Docker Web Server</title>\n",
+            "    </head>\n",
+            "    <body>\n",
+            "        <h1>Welcome to Docker Web Server</h1>\n",
+            "            <p>Created by Deepali Dabaria</p>\n",
+            "            </body>\n",
+            "            </html>\n",
+            "            "
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "print(\"Docker Web Server Project Created Successfully\")\n",
+        "print(\"Web Page Ready for Deployment\")"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "HFK446pdfN8T",
+        "outputId": "37050e51-9fb9-4584-c862-21df1a8c1c90"
+      },
+      "execution_count": 9,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Docker Web Server Project Created Successfully\n",
+            "Web Page Ready for Deployment\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "!ls"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "8_e7MlfRfP65",
+        "outputId": "dcf9107f-64bd-44fd-b7b7-f0ed24376880"
+      },
+      "execution_count": 10,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Dockerfile  index.html\tREADME.md  sample_data\n"
+          ]
+        }
+      ]
+    }
+  ]
+}
